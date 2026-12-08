@@ -1,11 +1,12 @@
 ---
 title: 购买渠道
 description: AI名人传各版本（Pro/Max/Mega/ProA/ProB）特点介绍、价格对比及购买渠道。
+sidebar: false
 ---
 
 # 购买渠道
 
-## 各版本特点介绍-
+## 各版本特点介绍
 
 ---
 

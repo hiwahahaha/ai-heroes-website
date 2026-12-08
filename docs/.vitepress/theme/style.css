@@ -216,6 +216,15 @@ body {
 }
 
 /* ========== 内容区 ========== */
+/* 关闭 aside 的页面（license / tech 等）VitePress 会把 content-container 撑满内容区，
+   中文一行会到 60 字以上；这类页面统一收回到 688px 阅读栏并居中 */
+@media (min-width: 960px) {
+  .VPDoc:not(.has-aside) .content-container {
+    max-width: 688px !important;
+    margin: 0 auto;
+  }
+}
+
 .vp-doc {
   padding-bottom: 40px;
 }
@@ -359,7 +368,8 @@ body {
 /* ========== 侧边栏 ========== */
 .VPSidebar {
   background: var(--vp-c-bg-alt) !important;
-  padding-top: 20px !important;
+  /* 让出顶部导航高度：VPNav z-index 30 > 侧栏 25，覆盖成 20px 会把首个分组标题永久遮住 */
+  padding-top: var(--vp-nav-height) !important;
 }
 .VPSidebar .group + .group {
   border-top: 1px solid var(--vp-c-divider);
@@ -514,27 +524,13 @@ body {
   box-shadow: 0 8px 32px rgba(200,164,92,0.15);
 }
 
-/* ========== 移动端导航（保持一级链接可见） ========== */
+/* ========== 移动端 ========== */
 @media (max-width: 768px) {
-  /* 保持顶部导航菜单在移动端可见 */
-  .VPNavBarMenu {
-    display: flex !important;
-  }
-  .VPNavBarHamburger {
-    display: none !important;
-  }
-  /* 导航链接缩小适应窄屏 */
-  .VPNavBarMenuLink {
-    font-size: 0.82rem !important;
-    padding: 0 8px !important;
-    white-space: nowrap;
-  }
+  /* 顶部一级导航沿用 VitePress 原生：<768px 隐藏 .VPNavBarMenu、显示汉堡，
+     由 VPLocalNav 的「菜单」按钮打开侧栏抽屉。
+     不要在这里强显 .VPNavBarMenu —— 5 个一级菜单会推到屏幕外，且 overflow 横滑无人能发现。 */
   .VPNavBarTitle .title {
     font-size: 0.95rem !important;
-  }
-  .VPNavBar {
-    flex-wrap: nowrap;
-    overflow-x: auto;
   }
   .VPHomeHero {
     padding: 48px 16px 40px !important;

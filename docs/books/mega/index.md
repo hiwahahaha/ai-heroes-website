@@ -1,5 +1,5 @@
 ---
-title: Mega版 — AI名人传大师版
+title: Mega版 · 大师版
 description: AI名人传Mega版面向AI从业者和研究者，提供最深度的技术解析，包含Transformer/GPT/Agent/扩散模型/AGI安全等12章论文拆解精读，及AI Agent实操。
 ---
 

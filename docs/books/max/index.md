@@ -1,5 +1,5 @@
 ---
-title: Max版 — AI名人传进阶版本
+title: Max版 · 进阶版本
 description: AI名人传Max版包含Pro版全部内容，额外增加32位AI名人榜、AI技术演进历史、强化学习、卷积神经网络、NLP大爆炸、Python崛起等深度内容。
 ---
 

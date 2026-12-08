@@ -136,6 +136,17 @@ export default defineConfig({
     logo: '/logo.png',
 
     // ==========================================
+    // 界面文案：主题自带文案默认英文（On this page / Menu / Return to top），统一中文化
+    // 字段名以 VitePress 1.6.4 的 theme-default 组件为准
+    // ==========================================
+    outline: { label: '本页目录', level: 2 },
+    sidebarMenuLabel: '菜单',
+    returnToTopLabel: '回到顶部',
+    darkModeSwitchLabel: '深色模式',
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
+
+    // ==========================================
     // 顶部导航栏（5个一级分类）
     // ==========================================
     nav: [
@@ -154,14 +165,15 @@ export default defineConfig({
     // 侧边栏
     // ==========================================
     sidebar: {
-      // 首页
+      // 首页：只放跨页入口。页内锚点（序言/创作初衷/各版本介绍等）由右侧本页目录
+      // 自动生成，这里再写一遍就是同指重复
       '/': [
         {
-          text: '欢迎来到AI名人传',
+          text: '快速通道',
           items: [
-            { text: '序言：AI重塑一切', link: '/#序言-ai重塑一切——走向有益的未来' },
-            { text: '创作初衷', link: '/#创作初衷' },
-            { text: '各版本介绍', link: '/#各版本介绍' }
+            { text: '免费试读', link: '/books/pro/' },
+            { text: '版本对比', link: '/purchase/' },
+            { text: '技术合作', link: '/tech/' }
           ]
         }
       ],
@@ -224,15 +236,7 @@ export default defineConfig({
         }
       ],
 
-      // 购买渠道
-      '/purchase/': [
-        {
-          text: '版本对比',
-          items: [
-            { text: '各版本特点介绍', link: '/purchase/' }
-          ]
-        }
-      ],
+      // 购买渠道：侧栏只有一条与正文目录同指的条目，改用页面级 frontmatter sidebar: false 关闭
 
       // 许可与合作
       '/license/': [
