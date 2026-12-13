@@ -336,6 +336,19 @@ body {
   white-space: nowrap;
 }
 
+/* 桌面端表格撑满：VitePress 默认 table{display:block}，width:100% 只决定块盒宽度，
+   内部行仍按内容收缩，导致表头与右边框右侧大片留白。改回 display:table 让 width:100% 生效
+   （≤768px 的移动端已在下方媒体查询里用 display:table + 换行处理） */
+@media (min-width: 769px) {
+  .vp-doc table {
+    display: table !important;
+  }
+  .vp-doc th,
+  .vp-doc td {
+    overflow-wrap: anywhere;
+  }
+}
+
 /* ========== 分割线 ========== */
 .vp-doc hr {
   margin: 40px 0 !important;
