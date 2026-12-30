@@ -63,11 +63,12 @@ body {
 }
 
 /* ========== 顶部导航栏 ========== */
+/* 注意：backdrop-filter 不能放在 .VPNav 上——它会成为固定定位后代的包含块，
+   把 .VPNavScreen（手机端导航抽屉）压成 0 高 → 手机上点汉堡没反应。
+   改为放在 .VPNavBar（与 .VPNavScreen 同级，不是它的祖先）上。 */
 .VPNav {
   border-bottom: 1px solid var(--vp-c-divider);
   background: rgba(250, 248, 245, 0.94) !important;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
 }
 .dark .VPNav {
   background: rgba(26, 26, 46, 0.94) !important;
@@ -77,6 +78,8 @@ body {
 .VPNavBar {
   background: transparent !important;
   border-bottom: none !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 /* 站点标题 */
