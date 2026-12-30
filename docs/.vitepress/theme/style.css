@@ -345,7 +345,7 @@ body {
   }
   .vp-doc th,
   .vp-doc td {
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
   }
 }
 
@@ -586,3 +586,12 @@ body {
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: var(--vp-c-border); border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--vp-c-text-3); }
+
+
+/* ========== 购买页：定价列不折行 ==========
+   原全局 overflow-wrap:anywhere 会把 "¥159" 拆成两行（列被压到 min-content）。
+   全局改回 break-word 后，这里再对购买页第 1 张表的定价列加 nowrap 兜底。 */
+.page-purchase .vp-doc table:first-of-type th:nth-child(2),
+.page-purchase .vp-doc table:first-of-type td:nth-child(2) {
+  white-space: nowrap;
+}
