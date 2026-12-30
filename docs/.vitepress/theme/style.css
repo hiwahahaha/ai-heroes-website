@@ -642,3 +642,27 @@ body {
     max-width: clamp(760px, 58vw, 1200px) !important;
   }
 }
+
+
+/* ========== 手机端汉堡按钮带文字「导航」 ==========
+   VitePress 原生只有一个 ☰ 图标，辨识度低；这里在同级伪元素上加文字，
+   展开时切换为「关闭」。≥768 原生已隐藏该按钮，故只在 <768 生效。 */
+@media (max-width: 767px) {
+  /* 组件内 scoped 规则 .VPNavBarHamburger[data-v] 写了 width:48px，特异性更高，这里要 !important */
+  .VPNavBarHamburger {
+    width: auto !important;
+    gap: 6px;
+    padding: 0 12px 0 6px !important;
+  }
+  .VPNavBarHamburger::after {
+    content: '导航';
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    color: var(--vp-c-brand-1);
+  }
+  .VPNavBarHamburger.active::after {
+    content: '关闭';
+  }
+}
