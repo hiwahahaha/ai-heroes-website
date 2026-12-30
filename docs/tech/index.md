@@ -14,7 +14,7 @@ pageClass: page-tech
 |------|------|
 | AI产品 | 关于AI名人传相关电子书产品 |
 | AI应用 | AI应用场景落地咨询、知识库搭建、MCP工作流搭建、智能化方案<br>财务 / 人力 / 办公 / 生产制造 / 多媒体内容制造与发布 / 大模型本地化部署 / Agent 与 skill 开发 / 公司组织架构与流程 AI 化重构 |
-| AI培训 | AI 智能体应用培训<br>workbuddy / hermes / deepsee harness / 从零到熟练使用 / comfyui 本地生图与漫据视频制作 / 多智能体协作 / skill 开发与技能蒸馏 |
+| AI培训 | AI 智能体应用培训<br>workbuddy / hermes / deepseek harness / 从零到熟练使用 / comfyui 本地生图与漫剧视频制作 / 多智能体协作 / skill 开发与技能蒸馏 |
 | AI论坛 | 邀请实战派大咖，举办线上、线下AI论坛交流、OPC交流 |
 
 ---
