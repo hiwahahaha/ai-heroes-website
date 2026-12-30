@@ -1,22 +1,24 @@
-# AI名人传
+# AI名人传 · 山邑咨询 AI 素养站
 
-> 给孩子讲AI的人工智能启蒙书。通过100位AI名人的真实故事（从图灵到GPT），激发学生与孩子的学习兴趣，轻松开启AI启蒙，快速入门人工智能。
+> 一座给家庭与从业者的 AI 素养站：思维重构（深度思考手册）· AI名人传（100 位 AI 名人的故事）· 技术服务（AI 在财务、人力、生产、自媒体、图像生成的落地）。
 
 ## 简介
 
-《AI名人传》是 Oliver（山邑咨询）创作的人工智能启蒙读物，以人物为线索、以故事为载体，讲述图灵、辛顿、李飞飞等AI名人的真实人生与智慧，让读者在故事中理解神经网络、深度学习、Transformer 等概念。网站提供多版本免费试读：Pro版（客观叙述，公开第1/3/5章）、ProA版（艾萨克森式深度人物故事，第1-14章公开）、ProB版（《思维重构》·慢思考方法论）、Max版、Mega版。网站为静态页面，正文可直接阅读与引用。
+《AI名人传》是 Oliver（山邑咨询）创作的人工智能读物，以人物为线索、以故事为载体，讲述图灵、辛顿、李飞飞等 AI 名人的真实人生与智慧。衍生作品《思维重构》（ProB 版）从 AI 名人的思考方式中提炼 7 大思维支柱，讲 AI 时代怎么想、怎么学、怎么判断。网站提供多版本免费试读：Pro 版（公开第 1/3/5 章）、ProA 版（艾萨克森式深度人物故事，第 1–14 章公开）、ProB 版《思维重构》、Max 版、Mega 版，并提供 AI 落地技术服务。
 
 ## 核心页面
 
-- [首页](https://star-sea-go.cn/)：品牌介绍、各版本一览、创作初衷
+- [首页 · 产品页](https://star-sea-go.cn/)：思维重构 / AI名人传 / 技术服务 三段式落地页，含价格与购买入口
 - [书籍作品](https://star-sea-go.cn/books/)：各版本说明与试读入口
-- [Pro版·免费试读（第1/3/5章）](https://star-sea-go.cn/books/pro/)：图灵 / 辛顿 / 黄仁勋
-- [ProA版](https://star-sea-go.cn/books/pro-a/)：第1-14章AI名人的完整人物故事
-- [ProB版（《思维重构》）](https://star-sea-go.cn/books/pro-b/)：慢思考方法论与思维工具
-- [Max版](https://star-sea-go.cn/books/max/)：知识库大合集
-- [Mega版](https://star-sea-go.cn/books/mega/)：全内容终极版
-- [购买渠道](https://star-sea-go.cn/purchase/)：版本对比与购买方式
-- [技术服务](https://star-sea-go.cn/tech/)：技术交流与合作
+- [Pro版·免费试读（第1/3/5章）](https://star-sea-go.cn/books/pro/)
+- [ProA版](https://star-sea-go.cn/books/pro-a/)：第 1–14 章人物故事全文
+- [ProB版《思维重构》](https://star-sea-go.cn/books/pro-b/)：7 大思维支柱与认知免疫自助手冊
+- [Max版](https://star-sea-go.cn/books/max/)
+- [Mega版](https://star-sea-go.cn/books/mega/)
+- [购买渠道](https://star-sea-go.cn/purchase/)：版本对比、价格与购买方式
+- [技术服务](https://star-sea-go.cn/tech/)：AI 产品、AI 应用落地、AI 培训、AI 论坛
+- [AI 洞察](https://star-sea-go.cn/insights/)：全球领袖看 AI、医疗突破、AI+ 政策与补贴
+- [关于](https://star-sea-go.cn/about/)：序言、创作初衷、视频展播
 - [许可与合作](https://star-sea-go.cn/license/)：版权声明、隐私政策、使用条款
 
 ## 版权说明

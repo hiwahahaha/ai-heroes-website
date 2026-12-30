@@ -3,8 +3,8 @@ import { defineConfig } from 'vitepress'
 // ===== 品牌与定位常量（SEO/GEO 全局复用，单点维护）=====
 const BRAND = 'AI名人传'
 const SITE_URL = 'https://star-sea-go.cn'
-const SITE_DESC = 'AI名人传：给孩子讲AI的人工智能启蒙书。通过100位AI名人的真实故事（从图灵到GPT），激发学生与孩子的学习兴趣，轻松开启AI启蒙，快速入门人工智能。'
-const BRAND_KEYWORDS = 'AI名人传,给孩子讲AI,AI启蒙,100位AI名人,AI名人故事,人工智能启蒙,快速学AI,AI名人传记,名人故事学AI,深度学习,图灵,AI教育'
+const SITE_DESC = '山邑咨询 · AI 素养站：《思维重构》深度思考手册、《AI名人传》100 位 AI 名人故事、以及 AI 在财务·人力·生产·自媒体·图像生成领域的技术服务与落地咨询。'
+const BRAND_KEYWORDS = '思维重构,AI名人传,给孩子讲AI,AI启蒙,100位AI名人,AI名人故事,深度思考,人工智能,AI应用,AI落地,AI培训,图灵,AI教育'
 
 export default defineConfig({
   title: BRAND,
@@ -27,17 +27,17 @@ export default defineConfig({
     ['meta', { name: 'robots', content: 'index, follow' }],
     // Open Graph
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: `${BRAND}：给孩子讲AI · 100位AI名人的故事` }],
+    ['meta', { property: 'og:title', content: `AI名人传 · 思维重构 · 技术服务｜山邑咨询 AI 素养站` }],
     ['meta', { property: 'og:description', content: SITE_DESC }],
     ['meta', { property: 'og:site_name', content: BRAND }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
     ['meta', { property: 'og:image', content: `${SITE_URL}/og-image.png` }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
-    ['meta', { property: 'og:image:alt', content: `${BRAND}：给孩子讲AI的100位AI名人故事` }],
+    ['meta', { property: 'og:image:alt', content: `AI名人传 · 思维重构 · 技术服务` }],
     // Twitter Card
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: `${BRAND}：给孩子讲AI · 100位AI名人的故事` }],
+    ['meta', { name: 'twitter:title', content: `AI名人传 · 思维重构 · 技术服务｜山邑咨询 AI 素养站` }],
     ['meta', { name: 'twitter:description', content: SITE_DESC }],
     ['meta', { name: 'twitter:image', content: `${SITE_URL}/og-image.png` }],
     // Sitemap hint
@@ -152,31 +152,21 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       {
-        text: '书籍作品',
+        text: 'AI名人传',
         link: '/books/',
         activeMatch: '/books/'
       },
       { text: '技术服务', link: '/tech/' },
-      { text: '购买渠道', link: '/purchase/' },
-      { text: '许可与合作', link: '/license/' }
+      { text: 'AI 洞察', link: '/insights/' },
+      { text: '关于', link: '/about/' },
+      { text: '购买渠道', link: '/purchase/' }
     ],
 
     // ==========================================
     // 侧边栏
     // ==========================================
     sidebar: {
-      // 首页：只放跨页入口。页内锚点（序言/创作初衷/各版本介绍等）由右侧本页目录
-      // 自动生成，这里再写一遍就是同指重复
-      '/': [
-        {
-          text: '快速通道',
-          items: [
-            { text: '免费试读', link: '/books/pro/' },
-            { text: '版本对比', link: '/purchase/' },
-            { text: '技术合作', link: '/tech/' }
-          ]
-        }
-      ],
+      // 首页（主落地页）与 /about/ /insights/ 不挂侧栏：页面级 sidebar:false + 这里不再设 '/' 段
 
       // 书籍作品
       '/books/': [
@@ -207,7 +197,7 @@ export default defineConfig({
           ]
         },
         {
-          text: 'ProB版（AI名人智慧思维）',
+          text: 'ProB版（思维重构）',
           items: [
             { text: '版本介绍', link: '/books/pro-b/' }
           ]
