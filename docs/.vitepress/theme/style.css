@@ -595,3 +595,12 @@ body {
 .page-purchase .vp-doc table:first-of-type td:nth-child(2) {
   white-space: nowrap;
 }
+/* 移动端表格规则里有 white-space: normal !important，这里用更高优先级 + !important 覆盖，并收窄内边距给金额让位 */
+@media (max-width: 768px) {
+  .page-purchase .vp-doc table:first-of-type th:nth-child(2),
+  .page-purchase .vp-doc table:first-of-type td:nth-child(2) {
+    white-space: nowrap !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+}
