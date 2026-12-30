@@ -246,6 +246,41 @@ export default defineConfig({
           items: [
             { text: '技术交流与服务', link: '/tech/' }
           ]
+        },
+        {
+          text: '站内更多',
+          items: [
+            { text: '首页', link: '/' },
+            { text: '书籍作品', link: '/books/' },
+            { text: '购买渠道', link: '/purchase/' },
+            { text: 'AI 洞察', link: '/insights/' }
+          ]
+        }
+      ],
+
+      // 关于
+      '/about/': [
+        {
+          text: '站内更多',
+          items: [
+            { text: '首页', link: '/' },
+            { text: 'AI 洞察', link: '/insights/' },
+            { text: '书籍作品', link: '/books/' },
+            { text: '技术服务', link: '/tech/' }
+          ]
+        }
+      ],
+
+      // AI 洞察
+      '/insights/': [
+        {
+          text: '站内更多',
+          items: [
+            { text: '首页', link: '/' },
+            { text: '关于', link: '/about/' },
+            { text: '书籍作品', link: '/books/' },
+            { text: '技术服务', link: '/tech/' }
+          ]
         }
       ],
 

@@ -1,7 +1,6 @@
 ---
 title: AI 洞察
 description: 全球领袖看 AI、AI 医疗突破、中国「AI+」政策与各地补贴、企业直招高中生 —— 《AI名人传》的行业观察与资料整理。
-aside: false
 ---
 
 # AI 洞察

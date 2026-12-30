@@ -1,7 +1,6 @@
 ---
 title: 关于 AI名人传
 description: 《AI名人传》的序言、创作初衷与视频展播 —— 山邑咨询在 AI Agent 辅助下的人机协同创作尝试。
-aside: false
 ---
 
 # 关于《AI名人传》
