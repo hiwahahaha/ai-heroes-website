@@ -139,3 +139,31 @@ export const faq = [
   { q: '完全不懂 AI 也能读吗？', a: '可以。《AI名人传》Pro 版是零基础启蒙；《思维重构》讲的是通用的思考方法，不要求技术背景。' },
   { q: '能开发票、团购或合作吗？', a: '可以。发邮件到 3472770851@qq.com，或到「技术服务」页留言，我们一对一沟通。' }
 ]
+
+
+export const showcase = [
+  {
+    no: '01',
+    title: 'Hermes Agent · 会计凭证自动录入',
+    desc: '演示账套：金蝶精斗云网络账套。Hermes Agent 用 CDP 工具像人一样操作网页，自动录入会计凭证 —— 提高财务录入的效率与数字准确性。',
+    media: { kind: 'video', src: '/showcase/accounting.mp4', poster: '/showcase/accounting-poster.jpg' }
+  },
+  {
+    no: '02',
+    title: 'Hermes Agent · PPT 自动制作',
+    desc: '《2027 年 AI 发展的 10 个观点》：自动生成 PPT 与讲解视频；PPT 里的插图由本地部署的 ComfyUI 生成（Qwen 量化模型），本地出图、减少 token 消耗。',
+    media: { kind: 'file', src: '/showcase/ai-10-views.pptx', name: 'AI通用技术的10个观点.pptx', note: 'PPT · 约 12 MB · 点击下载' }
+  },
+  {
+    no: '03',
+    title: 'Hermes Agent · 猎聘自动求职',
+    desc: '自动搜索岗位 → 自动投递 → 自动打招呼与简历发送，形成自动化搜索与投递闭环并生成报告；比手工搜到的岗位更多、岗位信息更准、投递情况自动汇报。',
+    media: { kind: 'chips', chips: ['自动搜索', '自动投递', '自动打招呼', '简历发送', '投递报告'] }
+  },
+  {
+    no: '04',
+    title: 'Hermes Agent · 多智能体协作建站',
+    desc: '本网站全部由 Hermes 自己制作 —— 本人非计算机专业，不懂网站制作与发布。从网站搭建、网页设计、域名注册、GitHub 托管到发布上线，全部由 AI 完成。',
+    media: { kind: 'site', src: '/logo.png', href: 'https://star-sea-go.cn', label: 'star-sea-go.cn', note: '本网站（网页图标 / 动画人图）' }
+  }
+]

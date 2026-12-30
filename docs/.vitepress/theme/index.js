@@ -11,6 +11,7 @@ import SectionHeroes from './components/SectionHeroes.vue'
 import SectionTech from './components/SectionTech.vue'
 import FaqList from './components/FaqList.vue'
 import MobileCtaBar from './components/MobileCtaBar.vue'
+import ShowcaseList from './components/ShowcaseList.vue'
 
 export default {
   extends: DefaultTheme,
@@ -24,5 +25,6 @@ export default {
     app.component('SectionTech', SectionTech)
     app.component('FaqList', FaqList)
     app.component('MobileCtaBar', MobileCtaBar)
+    app.component('ShowcaseList', ShowcaseList)
   }
 }
