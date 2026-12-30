@@ -604,3 +604,38 @@ body {
     padding-right: 8px !important;
   }
 }
+
+
+/* =========================================================
+   宽屏自适应（PC 大屏 ≥1440）
+   原生：.VPDoc:not(.has-sidebar) .container 上限 1104px，正文 688px 固定；
+   1920 屏左右各空 400+px。这里按视口放宽：容器 1620、正文 clamp(688,44vw,860)。
+   ========================================================= */
+@media (min-width: 1440px) {
+  .VPDoc:not(.has-sidebar) .container {
+    max-width: min(1620px, 100%) !important;
+  }
+  .VPDoc:not(.has-sidebar) .content {
+    max-width: none !important;
+  }
+  .VPDoc .content-container,
+  .VPDoc.has-aside .content-container,
+  .VPDoc:not(.has-aside) .content-container {
+    max-width: clamp(688px, 50vw, 1000px) !important;
+  }
+}
+
+/* 只在 ≥1620 视口放宽布局上限，避免 1440~1620 之间把侧栏挤窄 */
+@media (min-width: 1620px) {
+  :root {
+    --vp-layout-max-width: 1620px;
+  }
+}
+
+
+/* 购买页表格列多（5 列），宽屏下再放宽一档：正文栏吃满可用宽度 */
+@media (min-width: 1440px) {
+  .page-purchase .VPDoc .content-container {
+    max-width: clamp(760px, 58vw, 1200px) !important;
+  }
+}

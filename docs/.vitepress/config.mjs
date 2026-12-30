@@ -216,6 +216,29 @@ export default defineConfig({
         }
       ],
 
+      // 购买渠道：左侧放跨页入口（页内锚点由右侧「本页目录」负责，避免同指重复）
+      '/purchase/': [
+        {
+          text: '购买渠道',
+          items: [
+            { text: '全部版本与试读', link: '/books/' },
+            { text: '免费试读 Pro 版', link: '/books/pro/' },
+            { text: 'ProA 版全文', link: '/books/pro-a/' },
+            { text: 'ProB 版《思维重构》', link: '/books/pro-b/' },
+            { text: '技术服务', link: '/tech/' }
+          ]
+        },
+        {
+          text: '站内更多',
+          items: [
+            { text: '首页', link: '/' },
+            { text: 'AI 洞察', link: '/insights/' },
+            { text: '关于', link: '/about/' },
+            { text: '许可与合作', link: '/license/' }
+          ]
+        }
+      ],
+
       // 技术服务
       '/tech/': [
         {
