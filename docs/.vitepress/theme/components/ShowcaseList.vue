@@ -12,7 +12,19 @@ import { showcase } from '../../data/site.js'
 
       <div class="sc-media">
         <template v-if="it.media.kind === 'video'">
-          <video class="sc-video" controls preload="metadata" playsinline :poster="it.media.poster">
+          <video
+            class="sc-video"
+            controls
+            preload="metadata"
+            playsinline
+            draggable="false"
+            controlsList="nodownload noremoteplayback"
+            disablePictureInPicture
+            disableRemotePlayback
+            @contextmenu.prevent
+            @dragstart.prevent
+            :poster="it.media.poster"
+          >
             <source :src="it.media.src" type="video/mp4" />
             你的浏览器不支持视频播放，可<a :href="it.media.src">直接下载视频</a>。
           </video>

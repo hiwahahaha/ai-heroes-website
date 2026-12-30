@@ -703,6 +703,9 @@ body {
   border: 1px solid var(--vp-c-border);
   background: #000;
   object-fit: cover;
+  /* 仅在线观看：手机端长按「存储视频」也屏蔽 */
+  -webkit-touch-callout: none;
+  user-select: none;
 }
 .sc-file {
   display: flex;
