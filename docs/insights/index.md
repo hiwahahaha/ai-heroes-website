@@ -178,5 +178,3 @@ aside: false
 
 > **来源**：上观新闻
 > [《腾讯向中学生推出暑期实践、吉利直接招高中生，释放了什么信号？》](https://www.shobserver.com/staticsg/res/html/web/newsDetail.html?id=1093365)
-
-*最后更新：2026年12月*

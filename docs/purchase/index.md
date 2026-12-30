@@ -22,8 +22,6 @@ sidebar: false
 
 > **🎉 2026年1月-12月中国法定节假日期间，全部作品半价。**
 
-
-
 ---
 
 ## 购买方式
@@ -38,7 +36,6 @@ https://ocncn9p6wld7.feishu.cn/share/base/form/shrcnm5dcsafOwcdG7DDtKGojMb
 
 3.付款后自动发货到邮箱，见下文发货说明
 
-
 ### 方式二：线下微信、qq
 
 1.扫码添加微信StarSeaGo,付款后工作人员拉人入AI名人传群
@@ -48,7 +45,6 @@ https://ocncn9p6wld7.feishu.cn/share/base/form/shrcnm5dcsafOwcdG7DDtKGojMb
 2.qq、微信沟通选定产品并付款
 
 3.邮箱发货，见下文发货说明
-
 
 ---
 
@@ -62,9 +58,6 @@ https://ocncn9p6wld7.feishu.cn/share/base/form/shrcnm5dcsafOwcdG7DDtKGojMb
 | 关于退货 | 因是电子资料，邮件收到电子书pdf后不退货 |
 | 发货邮箱 | 3472770851@qq.com |
 
-
-
-
 ---
 
 ## 联系方式
@@ -74,7 +67,3 @@ https://ocncn9p6wld7.feishu.cn/share/base/form/shrcnm5dcsafOwcdG7DDtKGojMb
 | 邮箱 | 3472770851@qq.com |
 | 网站 | https://star-sea-go.cn |
 | 经办 | 朱先生 |
-
----
-
-*最后更新：2026年5月*

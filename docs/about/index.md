@@ -88,10 +88,3 @@ aside: false
   <button class="carousel-arrow left" onclick="carouselScrollLeft()">‹</button>
   <button class="carousel-arrow right" onclick="carouselScrollRight()">›</button>
 </div>
-
-
----
-
-*最后更新：2026年5月*
-
-*最后更新：2026年12月*
